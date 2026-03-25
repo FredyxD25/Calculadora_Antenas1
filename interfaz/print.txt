@@ -1,0 +1,86 @@
+===== Datos del objeto =====
+
+f = 71.6000 M
+A_real = 7.1300 
+B_real = 4.3200 
+phiB_real = 13.1600 
+Theta = 26.3300 
+caso = Cálculo con Θ conocido φA negativo
+w = 449.8761 M
+k = 1.4996 
+lambda_onda = 4.1899 
+t = 13.9665 n
+Ac = 19.6708 milis
+Cc = 53.5837 milis
+Dc = 0
+Dr = 0
+Ec = 0
+Er = 0
+phiA_pos = 59.9553 
+phiA_neg = 326.3647 
+Bc_pos = -44.4527 milis
+Fc_pos = -531.3138 milis
+Fr_pos = -531.3138 milis
+Ar_phi_pos = 8.6713 milis
+Br_phi_pos = 0
+Cr_phi_pos = 64.5831 milis
+semieje_SH_phi_pos = 7.8277 
+semieje_SV_phi_pos = 2.8682 
+
+vertices_rotados_phi_pos:
+  V1_rotado: x = 7.828, y = 0.000
+  V2_rotado: x = 0.000, y = 2.868
+  V3_rotado: x = -7.828, y = 0.000
+  V4_rotado: x = 0.000, y = -2.868
+
+vertices_cartesianos_phi_pos:
+  V1_cartesiano: x = 7.016, y = 3.472
+  V2_cartesiano: x = -1.272, y = 2.571
+  V3_cartesiano: x = -7.016, y = -3.472
+  V4_cartesiano: x = 1.272, y = -2.571
+focox_rotado_phi_pos = 7.2832
+focoy_rotado_phi_pos = 0
+
+focos_rotados_phi_pos:
+  F1_rotado: x = 7.283, y = 0.000
+  F2_rotado: x = -7.283, y = 0.000
+
+focos_cartesianos_phi_pos:
+  F1_cartesiano: x = 6.528, y = 3.230
+  F2_cartesiano: x = -6.528, y = -3.230
+lado_recto_coordenadas_phi_pos = [(6.0614816856554095, 4.172370490038716), (-6.0614816856554095, -4.172370490038716), (6.99379701619839, 2.28845778372604), (-6.99379701619839, -2.28845778372604)]
+lado_recto_phi_pos = 42.7247
+caso_semieje = semieje_SV < semieje_SH
+Bc_neg = -44.4527 milis
+Fc_neg = -531.3138 milis
+Fr_neg = -531.3138 milis
+Ar_phi_neg = 8.6713 milis
+Br_phi_neg = 0.0000 p
+Cr_phi_neg = 64.5831 milis
+semieje_SH_phi_neg = 7.8277
+semieje_SV_phi_neg = 2.8682
+
+vertices_rotados_phi_neg:
+  V1_rotado: x = 7.828, y = 0.000
+  V2_rotado: x = 0.000, y = 2.868
+  V3_rotado: x = -7.828, y = 0.000
+  V4_rotado: x = 0.000, y = -2.868
+
+vertices_cartesianos_phi_neg:
+  V1_cartesiano: x = 7.016, y = 3.472
+  V2_cartesiano: x = -1.272, y = 2.571
+  V3_cartesiano: x = -7.016, y = -3.472
+  V4_cartesiano: x = 1.272, y = -2.571
+focox_rotado_phi_neg = 7.2832
+focoy_rotado_phi_neg = 0
+
+focos_rotados_phi_neg:
+  F1_rotado: x = 7.283, y = 0.000
+  F2_rotado: x = -7.283, y = 0.000
+
+focos_cartesianos_phi_neg:
+  F1_cartesiano: x = 6.528, y = 3.230
+  F2_cartesiano: x = -6.528, y = -3.230
+lado_recto_coordenadas_phi_neg = [(6.0614816856554095, 4.172370490038713), (-6.0614816856554095, -4.172370490038713), (6.99379701619839, 2.2884577837260363), (-6.99379701619839, -2.2884577837260363)]
+lado_recto_phi_neg = 42.7247
+d

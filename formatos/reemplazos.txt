@@ -1,0 +1,48 @@
+reemplazos = { 
+            # --- Magnitudes principales ---
+            "A_real": "A", "B_real": "B",
+            "phiA_real": "φA", "phiB_real": "φB",
+            "Theta": "θ", "theta": "θ",
+            "lambda_onda": "λ", "w": "ω", "k": "k", "t": "t", "f": "f",
+            "caso": "Caso", "Caso_semieje": "Caso_semieje",
+
+            # --- Parámetros generales ---
+            "Ac": "Ac", "Bc": "Bc", "Cc": "Cc", "Dc": "Dc",
+            "Ec": "Ec", "Er": "Er", "Dr": "Dr",
+            "Ar": "Ar", "Br": "Br", "Cr": "Cr", "Dr": "Dr", "Er": "Er",
+            "Fc": "Fc", "Fr": "Fr",
+
+            # --- Fases ---
+            "phiA_pos": "φA⁺", "phiA_neg": "φA⁻",
+            "phiB_pos": "φB⁺", "phiB_neg": "φB⁻",
+
+            # --- Lado recto / semiejes ---
+            "lado_recto_phi_pos": "Lr⁺", "lado_recto_phi_neg": "Lr⁻",
+            "lado_recto_coordenadas_phi_pos": "Lr⁺ coordenadas",
+            "lado_recto_coordenadas_phi_neg": "Lr⁻ coordenadas",
+            "semieje_SH_phi_pos": "SH⁺", "semieje_SV_phi_pos": "SV⁺",
+            "semieje_SH_phi_neg": "SH⁻", "semieje_SV_phi_neg": "SV⁻",
+
+            # --- Coordenadas, vértices y focos ---
+            "vertices_rotados_phi_pos": "Vertices rotados⁺",
+            "vertices_rotados_phi_neg": "Vertices rotados⁻",
+            "vertices_cartesianos_phi_pos": "Vertices cartesianos⁺",
+            "vertices_cartesianos_phi_neg": "Vertices cartesianos⁻",
+
+            "focos_rotados_phi_pos": "Focos rotados⁺",
+            "focos_rotados_phi_neg": "Focos rotados⁻",
+            "focos_cartesianos_phi_pos": "Focos cartesianos⁺",
+            "focos_cartesianos_phi_neg": "Focos cartesianos⁻",
+
+            "focox_rotado_phi_pos": "Foco⁺ x rotado",
+            "focoy_rotado_phi_pos": "Foco⁺ y rotado",
+            "focox_rotado_phi_neg": "Foco⁻ x rotado",
+            "focoy_rotado_phi_neg": "Foco⁻ y rotado",
+
+            # --- Genéricos por sufijo (para nombres derivados) ---
+            "_phi_pos": "⁺", "_phi_neg": "⁻",
+            "_rotado": " rotado", "_cartesiano": " cartesiano",
+            "_coordenadas": " coordenadas",
+            "_pos": "⁺", "_neg": "⁻"
+        }
+
